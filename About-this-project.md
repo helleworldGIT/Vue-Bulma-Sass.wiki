@@ -2,9 +2,9 @@
 
 First of all, I'm really glad and thankful you've come here to read all of this.
 
-In this project you'll find **a simple and quick template of a Vuejs project where you can use SASS as well as Bulma CSS**. I'm planning to upload **3 templates**: Vue+Bulma CSS, Vue+Sass and Vue+Bulma+SASS.
+In this project you'll find **a simple and quick template of a Vuejs project where you can use SASS as well as Bulma CSS**.
 
-# What do you need to use this?
+# What do you need to use this if your download my template?
 
 You'll be needing the following:
 
