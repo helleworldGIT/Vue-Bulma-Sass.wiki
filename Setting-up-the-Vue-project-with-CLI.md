@@ -20,9 +20,4 @@ npm install
 
 This will take time. Grab a cup of coffe or tea and read your favorite book for a while.
 
-After this, we'll be ready to start running our project, just type
-```
-npm run dev
-```
-
-and we'll be ready to get to the next step: implementing SASS!
+After this, we'll be ready to integrate SASS in our project.
