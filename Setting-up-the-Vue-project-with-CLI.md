@@ -5,7 +5,10 @@ First of all we'll need a **folder** where our project will be created. An examp
 npm install --global vue-cli
 ```
 
-After it finishes doing its magic, we'll type ```vue```, and a bunch of options will appear. The one we'll be using is the following: *vue init webpack projectname*; for example: ```vue init webpack VSBTemplate```.
+After it finishes doing its magic, we'll type 
+```vue```, 
+and a bunch of options will appear. The one we'll be using is the following: *vue init webpack projectname*; for example: 
+```vue init webpack VSBTemplate```.
 
 It'll ask you a few questions which you'll have to answer according your needs/preferences. After that, we'll be ready to use the next line:
 ```
