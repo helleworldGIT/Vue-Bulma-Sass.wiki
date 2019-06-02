@@ -1,119 +1,27 @@
-# A warning
+# Creating our Vue project
 
-First of all, here is a **warning** with this part:
-SASS doesn't work as the pure SASS does on Vue. Now, what does this mean?
+First of all,  we'll create our project folder. It can be named, for example, 'VSB Template'.
 
-A normal SASS behaviour would be as it follows:
-
-> SASS/SCSS file -> is compiled to normal CSS.
-
-On Vue, we won't see the resulting CSS file. **It'll be automatically detected and translated internally on our Vue project**.
-
-# Install SASS on our project
-
-On our open terminal, inside our project's folder, we'll type the next line
+We'll open our folder into the terminal and then, type
 ```
-npm install -D sass-loader node-sass
+npm install --global vue-cli
 ```
-
-After this finishes, we'll search inside our **build** folder a file named **webpack.base.conf.js**, and paste this inside our "module, rules" code block:
-```javascript
-  module: {
-    rules: [
-// PASTE THIS PART Start
-        {
-        test: /\.scss$/,
-        use: [
-          'vue-style-loader',
-          'css-loader',
-          'sass-loader'
-        ]
-      },
-// PASTE THIS PART Ending
+When this is done, we'll type
+```
+vue
+```
+to check the available options. We'll go with "vue init webpack *ourprojectname*":
+```
+vue init webpack vsbtemplate
 ```
 
-Now,
-# How will we use SASS inside Vue components?
+you'll must answer a bunch of questions based on your needs or preferences. After that, we'll perform our beloved
 
-A Vue component has the next **structure modules**:
-
-> Template; Script; Style.
-
-Template and script will remain the same; however, we must now indicate to our style block that now he speaks in SASS. How? As it follows:
-
-```HTML CSS
-<style lang="scss" scoped>
-/** Your styles here. **/
-</style>
+```
+npm install
 ```
 
-This way, we will create a simple HTML block inside our **<template>** block that we'll be using for the purpose of our first testing:
-```HTML
-<template>
-   <div>
-      <h1>This is my new project</h1>
-      <h3>I'm implementing SASS!</h3>
-   </div>
-</template>
-```
+and...
+### This is it!
 
-And then, we will add these lines inside our **<style lang="scss" scoped>** block:
-```SCSS
-$color-customred: #ff3c32;
-$color-customgreen: #32ff5b;
-
-h1{
-   color: $color-customred;
-}
-h3{
-   color: $color-customgreen;
-}
-```
-
-We'll type
-```
-npm run dev
-```
-on our terminal, getting into our localhost direction on our browser and then...
-
-## It WORKS!
-
-Now you may be wondering...
-# How can I import my SASS partials into the components?
-
-We will create a **css** folder inside our 'src' folder. Inside that css folder, we'll create a **_fonts.scss** file.
-
-Inside our _fonts.scss file, we'll paste the following lines:
-```SCSS
-// CUSTOM FONTS
-@import url('https://fonts.googleapis.com/css?family=Catamaran|Merriweather&display=swap');
-
-// FONTS VARIABLES
-$catamaran-font: 'Catamaran', sans-serif;
-$merriweather-font: 'Merriweather', serif;
-```
-
-It's time to use this awesome partial into our style block. Let's go back to our component and link it:
-```SCSS
-// Importing our partial.
-@import '../css/fonts.scss';
-$color-customred: #ff563c;
-$color-customgreen: #3cffa1;
-
-h1{
-  color: $color-customred;
-  // Using our custom fonts.
-  font-family: $merriweather-font;
-}
-h3{
-  color: $color-customgreen;
-  // Using our custom fonts.
-  font-family: $catamaran-font;
-}
-```
-
-# What you've learn so far
-
-Now you already set up your Vue project. It admits SASS and it is able to import your SASS partials. You could do the same importing more partials or creating mixins, functions and the long etc that SASS has.
-
-Our next part is implementing **Bulma CSS**, which, if you still haven't heard about it, you should [Check it already](https://bulma.io/) because it is a GREAT alternative to Bootstrap.
+Our project is ready to get integrated with SASS and Bulma CSS!
