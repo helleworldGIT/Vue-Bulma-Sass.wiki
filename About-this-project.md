@@ -18,6 +18,10 @@ Bulma CSS -> [In case you don't know what it is](https://bulma.io/) *PS; BEST BO
 
 SASS -> [In case you still don't know what SASS is](https://sass-lang.com/)
 
+# What this project IS NOT
+
+This is **not a guide to learn how to use SASS, Vue or Bulma**. However, I don't dismiss the idea to create some guides of them on the near future.
+
 ## Anything else?
 
 Nope. Just go on and **let's create a Vue+Sass+Bulma project** to use in your projects or side-projects. May the npm be with you.
