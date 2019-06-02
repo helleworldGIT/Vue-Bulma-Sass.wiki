@@ -112,7 +112,7 @@ h3{
 }
 ```
 
-# What you've learn so far
+# What you've learned so far
 
 Now you already set up your Vue project. It admits SASS and it is able to import your SASS partials. You could do the same importing more partials or creating mixins, functions and the long etc that SASS has.
 
