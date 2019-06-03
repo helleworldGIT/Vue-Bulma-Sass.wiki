@@ -59,6 +59,7 @@ This way, we will create a simple HTML block inside our **<template>** block tha
 
 And then, we will add these lines inside our **<style lang="scss" scoped>** block:
 ```SCSS
+// Custom variables.
 $color-customred: #ff3c32;
 $color-customgreen: #32ff5b;
 
@@ -97,6 +98,7 @@ It's time to use this awesome partial into our style block. Let's go back to our
 ```SCSS
 // Importing our partial.
 @import '../css/fonts.scss';
+// Custom variables.
 $color-customred: #ff563c;
 $color-customgreen: #3cffa1;
 
