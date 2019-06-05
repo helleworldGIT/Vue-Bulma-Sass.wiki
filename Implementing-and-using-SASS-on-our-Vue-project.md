@@ -47,7 +47,7 @@ Template and script will remain the same; however, we must now indicate to our s
 </style>
 ```
 
-This way, we will create a simple HTML block inside our **<template>** block that we'll be using for the purpose of our first testing:
+Now, we will create a simple HTML code inside our **template** block that we'll be using for the purpose of our first testing:
 ```HTML
 <template>
    <div>
@@ -57,7 +57,7 @@ This way, we will create a simple HTML block inside our **<template>** block tha
 </template>
 ```
 
-And then, we will add these lines inside our **<style lang="scss" scoped>** block:
+After that, we will add these lines inside our **<style lang="scss" scoped>** block:
 ```SCSS
 // Custom variables.
 $color-customred: #ff3c32;
