@@ -24,4 +24,4 @@ npm install
 and...
 ### This is it!
 
-Our project is ready to get integrated with SASS and Bulma CSS!
+Our project is ready to get integrated with [SASS](https://github.com/helleworldGIT/Vue-Bulma-Sass/wiki/Implementing-and-using-SASS-on-our-Vue-project) and [Bulma](https://github.com/helleworldGIT/Vue-Bulma-Sass/wiki/Implementing-Bulma-CSS-into-Vue)!
