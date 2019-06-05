@@ -39,7 +39,7 @@ A Vue component has the next **structure modules**:
 
 > Template; Script; Style.
 
-Template and script will remain the same; however, we must now indicate to our style block that now he speaks in SASS. How? As it follows:
+Template and script will remain the same; however, we must now indicate to our style block that now he speaks in SASS|SCSS. How? As it follows:
 
 ```HTML CSS
 <style lang="scss" scoped>
