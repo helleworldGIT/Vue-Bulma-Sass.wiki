@@ -24,4 +24,4 @@ This is **not a guide to learn how to use SASS, Vue or Bulma**. However, I don't
 
 ## Anything else?
 
-Nope. Just go on and **let's create a Vue+Sass+Bulma project** to use in your projects or side-projects. May the npm be with you.
+Nope. Just go on and **let's create a Vue+Sass+Bulma project** to use in your projects or side-projects. May the npm be with you. [Start!](https://github.com/helleworldGIT/Vue-Bulma-Sass/wiki/Setting-up-the-Vue-project---CLI)
