@@ -1,5 +1,5 @@
 # First of all,
-there are a lot of ways on using Bulma. In this case, we'll only need their styles, in other words, their **css main file**. To get it, we'll visit [Bulma CSS main page](https://bulma.io/bulma-start/) and download their pack.
+there are a lot of ways of using Bulma. In this case, we'll only need their styles, in other words, their **css main file**. To get it, we'll visit [Bulma CSS main page](https://bulma.io/bulma-start/) and download their pack.
 
 Open the package, we'll go into the 'css' folder, get their **main.css Bulma** file and paste it into our css folder in our project.
 
