@@ -7,11 +7,11 @@ A normal SASS behaviour would be as it follows:
 
 > SASS/SCSS file -> is compiled to normal CSS.
 
-On Vue, we won't see the resulting CSS file. **It'll be automatically detected and translated internally in our Vue project**.
+In Vue, we won't see the resulting CSS file. **It'll be automatically detected and translated internally in our Vue project**.
 
 # Installing SASS in our project
 
-On our open terminal, inside our vue project's folder (where we want to install SASS), we'll type the next line
+In our open terminal, inside our vue project's folder (where we want to install SASS), we'll type the next line
 ```
 npm install -D sass-loader node-sass
 ```
