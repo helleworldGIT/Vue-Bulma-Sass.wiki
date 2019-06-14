@@ -75,7 +75,7 @@ We'll type
 ```
 npm run dev
 ```
-on our terminal, getting into our localhost direction on our browser and then...
+in our terminal. Now, we'll type our localhost direction in our browser and...
 
 ## It WORKS!
 
