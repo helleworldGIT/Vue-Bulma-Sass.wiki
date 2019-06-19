@@ -13,7 +13,7 @@ In Vue, we won't see the resulting CSS file. **It'll be automatically detected a
 
 In our open terminal, inside our vue project's folder (where we want to install SASS), we'll type the next line
 ```
-npm install -D sass-loader node-sass
+npm install --save-dev -D sass-loader node-sass
 ```
 
 After this finishes, we'll search inside our **build** folder a file named **webpack.base.conf.js**, and paste this inside our "module, rules" code block:
